@@ -1,3 +1,5 @@
+<img width="832" height="1248" alt="image" src="https://github.com/user-attachments/assets/516c6bf9-042b-4a87-b5a8-67b2060e0511" />
+
 Morphs DupeSweep — Comprehensive Application Profile & Technical Description
 
 1. Executive Summary & Core Mission
