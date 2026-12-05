@@ -1,4 +1,4 @@
-<img width="832" height="1248" alt="image" src="https://github.com/user-attachments/assets/516c6bf9-042b-4a87-b5a8-67b2060e0511" />
+<img width="896" height="446" alt="image" src="https://github.com/user-attachments/assets/deb4611d-9121-4d69-a160-018b31f38fa5" />
 
 Morphs DupeSweep — Comprehensive Application Profile & Technical Description
 
