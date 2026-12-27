@@ -1,57 +1,20 @@
-<img width="896" height="446" alt="image" src="https://github.com/user-attachments/assets/deb4611d-9121-4d69-a160-018b31f38fa5" />
+<img width="832" height="1248" alt="image" src="https://github.com/user-attachments/assets/f2f4db5e-7fcb-4a59-a3af-e041779d3519" />
 
-### **Morphs DupeSweep — Perceptual Duplicate Finder & ZIP Repacker**
+### Morphs DupeSweep — Perceptual Duplicate Hunter & ZIP Re-Packer
+**Tagline:** Find near-identical photos, burst shots, and low-res clutter offline.
 
-**Clean up bloated photo libraries and `.ZIP` archives without losing your originals—100% offline, private, and fast.**
+**Overview:**
+Morphs DupeSweep uses a 12-worker perceptual dHash + color-sanity engine to detect exact and visually similar duplicate photos—even when resized or re-saved. Cached fingerprints and thumbnails in IndexedDB make repeat scans near-instant while keeping your original storage untouched until you choose to act.
 
-Morphs DupeSweep scans your photos, folders, or `.ZIP` archives directly on your device using perceptual `dHash` fingerprinting and color verification. Review matches side-by-side, flag low-resolution clutter, and export clean `.ZIP` volumes or in-place Termux cleanup scripts—with zero cloud uploads required for scanning.
+**Key Features:**
+* **Perceptual & Exact Duplicate Detection:** Catch burst shots (`dHash ≤ 8` on Free), balanced visual matches (`dHash ≤ 4` on Standard+), exact bit-identical files (`dHash = 0`), or custom Hamming thresholds (`0–12` on Pro).
+* **Low-Res Finder & Smart Auto-Keep:** Flag small/micro thumbnails (`<1080px` down to `<250px` / custom px) and automatically pick Keepers by shortest filename, oldest timestamp, largest file size, or highest resolution.
+* **Side-by-Side Visual Review:** Compare Keeper vs. Duplicate metadata, resolution, and file size before marking files as Keep, Dupe, or Safe.
+* **1-Tap Termux Move & Undo:** Move marked duplicates into `_Morphs_Duplicates` in-place via the Universal MC Termux Server with full Undo support (Pro), export `move_dupes.sh` (Standard+), or pack Clean / Dupes / Exact-Deduped `.ZIP` volumes.
+* **11-Theme Engine:** 10 presets + Custom Theme Mixer (Pro), Wake Lock, and Notch Safe-Zone Buffer.
 
----
-
-### **Key Features**
-* **100% Local & Private Scanning:** All perceptual hashing, thumbnail caching (IndexedDB), and `.ZIP` re-packing happen locally in your browser or Android container.
-* **Fast `.ZIP` Archive Mode & Smart File Picker:** Load `.ZIP` archives directly without extracting them first, add loose photos via your system file manager, or select folders directly in supported browsers.
-* **Zero-RAM Streaming `.ZIP` Repacker:** Export **Clean Photos (Keepers Only)**, **Dupes Only**, or run **Quick Exact CRC-32 Dedupe**—with automatic multi-volume splitting (by MB or file count) and optional folder flattening.
-* **Side-by-Side Visual Review:** Compare flagged photos with full resolution, file size, timestamp, and path details, or override decisions with one-tap **Keep / Move / Safe** actions.
-* **Low-Resolution Image Finder:** Catch blurry thumbnails, micro-icons, and undersized images alongside duplicates.
-* **Termux Power Integration:** Export `move_dupes.sh` scripts for in-place phone cleanup, or stream unlimited `.ZIP` volumes straight to phone storage via the local Termux HTTP receiver (`127.0.0.1:8765`).
-* **Accessible & Customizable UI:** 10 high-contrast themes + Custom Theme Mixer, 4 typography scales, and a Safe Notch / Dead-Zone top buffer.
-
----
-
-### **Tier Breakdown**
-
-* **Core Free**
-  * **Queue & Cap:** Up to **200 photos** per scan | Max **5 duplicates** per scan
-  * **Similarity Mode:** Burst / Near-Identical (`dHash ≤ 8`)
-  * **Low-Res Filter:** Off or Below Full HD (`< 1080px`)
-  * **Auto-Keep Rule:** Keep Shortest Filename
-  * **Extras:** Light & Dark themes, Small & Medium typography, single `.ZIP` export
-
-* **Supporter Tier (Donation)**
-  * **Queue & Cap:** Up to **500 photos** per scan | Max **8 duplicates** per scan
-  * **Low-Res Filter:** Below HD (`< 720px`)
-  * **Auto-Keep Rule:** Keep Oldest Timestamp (Original File)
-  * **Extras:** Matrix Green theme + Bronze Supporter Crown
-
-* **Standard Tier ($5.99)**
-  * **Queue & Cap:** Up to **2,500 photos** per scan | Max **15 duplicates** per scan
-  * **Similarity Mode:** Balanced Visual (`dHash ≤ 4`)
-  * **Low-Res Filter:** Small Images (`< 400px`)
-  * **Auto-Keep Rule:** Keep Largest File Size (Bytes)
-  * **Extras:** Multi-volume `.ZIP` splitting, `move_dupes.sh` Termux script export, CSV Audit Reports, Cyber Yellow & Cyber Pink themes, Large (15px) typography
-
-* **Pro Premier Tier ($11.99)**
-  * **Queue & Cap:** **Unlimited photos**, **Unlimited duplicates**, **Unlimited archive size**
-  * **Similarity Mode:** Exact Bit-Identical (`dHash = 0`) & Custom Hamming Distance Slider (`0–12`)
-  * **Low-Res Filters:** Tiny Images (`< 300px`), Micro Thumbnails (`< 250px`), & Custom Minimum (`px`) Slider
-  * **Auto-Keep Rule:** Keep Highest Resolution (`Width × Height`)
-  * **Extras:** Direct Termux Localhost Pipe (`127.0.0.1:8765`) + 1-Line Termux Runner, JSON Audit Session Reports, all 10 Themes + **Custom Theme Mixer**, Extra Large (17px) typography
-
----
-
-### **Links**
-* **Standard License:** https://payhip.com/b/hmkfC
-* **Pro Premier License:** https://payhip.com/b/d6sz3
-* **Morphs Creations Store:** https://payhip.com/morphscreations
-* **Support / Tip:** https://ko-fi.com/morph699 | https://paypal.me/morph699
+**Tier Quotas:**
+* **Core Free:** Up to **15** photos scanned & **15** duplicates (extras inside `.ZIP` excluded)
+* **Donation / Supporter:** Up to **25** photos & **25** duplicates + Oldest Timestamp & `<720px` filter
+* **Standard ($5.99):** Up to **50** photos & **50** duplicates + `dHash ≤ 4`, Largest Size Auto-Keep, `.CSV` & `move_dupes.sh`
+* **Pro ($11.99):** **Unlimited** photos & duplicates + Exact/Custom dHash, Highest-Res Auto-Keep, Micro/Custom Low-Res filters, 1-Tap Termux Move & Undo, JSON reports & Theme Mixer
